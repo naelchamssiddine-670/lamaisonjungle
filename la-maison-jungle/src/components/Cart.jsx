@@ -2,6 +2,8 @@
  * Le composant Cart représente le panier de courses.
  */
 
+import styles from '../styles/Cart.module.css'
+
 const Cart = () => {
     const majouwayi = 10
     const féléké = 1
@@ -9,8 +11,8 @@ const Cart = () => {
 
 
     return (
-        <div>
-            <h2>Panier</h2>
+        <div className={styles.cart}>
+            <h2>Panier:</h2>
             <ul>
                 <li>Majouwayi: {majouwayi}€</li>
                 <li>Féléké: {féléké}€</li>

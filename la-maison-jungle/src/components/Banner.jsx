@@ -4,21 +4,28 @@
  */
 
 // J'importe le fichier Banner.css appliqué au composant Banner.jsx
-import '../styles/Banner.css'
+import styles from '../styles/Banner.module.css'
 // J'importe le logo
 import logo from '../assets/nico-ruge.jpg'
 
 
 
 const Banner = () => {
+    // Je cree une variable qui contient le texte du titre de ma banniere.
     const title = "Bienvenue à la maison"
 
 
 
+    // Le return permet d'afficher le contenu HTML/JSX de mon composant.
     return (
-        <div className= "banner">
-            <img src={logo} alt="Logo de la maison"className='banner-logo'/>
-            <h1 className="banner-title">{title}</h1>
+        // Cette div est le bloc principal de la banniere.
+        <div className= {styles.banner}>
+            {/* Cette balise img affiche l'image du logo importee plus haut. */}
+            <img src={logo} alt="Logo de la maison"
+            className={styles.logo}/>
+
+            {/* Cette balise h1 affiche le titre contenu dans la variable title. */}
+            <h1 className={styles.title}>{title}</h1>
 
         </div>
     )

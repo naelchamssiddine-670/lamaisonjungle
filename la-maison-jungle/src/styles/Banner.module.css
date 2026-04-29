@@ -1,0 +1,43 @@
+/**
+Mise en forme du composant Banner.jsx
+*/
+
+.banner { /** Le banner permet de selectionner la class banner qui se trouve dans le composant Banner.jsx*/
+    /* display flex permet de placer les elements de la banniere sur une meme ligne. */
+    display: flex;
+    /* align-items center aligne les elements verticalement au centre. */
+    align-items: center;/*Aligner au centre*/
+    /* justify-content space-between met de l'espace entre le logo et le titre. */
+    justify-content: space-between;
+    /* padding ajoute de l'espace a l'interieur de la banniere. */
+    padding: 32px;
+    /* border-bottom ajoute une bordure en bas de la banniere. */
+    border-bottom: 3px solid #8fa4aa;
+    /* background-color donne une couleur de fond a la banniere. */
+    background-color: blue;
+
+}
+
+.title {
+    /* color change la couleur du texte du titre. */
+    color: black;
+    /* font-size change la taille du titre. */
+    font-size: 3rem;
+    /* margin 0 retire la marge par defaut du h1. */
+    margin: 0;
+    /* font-family change la police d'ecriture du titre. */
+    font-family: 'Georgia', serif;
+
+}
+
+.logo {
+    /* height auto garde les proportions de l'image. */
+    height: auto;
+    /* width definit la largeur du logo. */
+    width: 100px;
+    /* margin-left ajoute un espace a gauche du logo. */
+    margin-left: 20px;
+    /* border-radius arrondit les coins de l'image. */
+    border-radius: 20%;
+}
+
