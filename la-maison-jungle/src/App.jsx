@@ -10,6 +10,8 @@ import Banner from './components/Banner'
 // J'importe le composants Cart.jsx
 import Cart from './components/Cart'
 
+import ShoppingList from './components/ShoppingList'
+
 // Je déclaration le composant principal de l'application
 function App() {
 
@@ -21,6 +23,9 @@ function App() {
 
       {/* Affichage du composant Cart */}
       <Cart />
+
+      {/* Affichage du composant ShoppingList */}
+      <ShoppingList />
     </>
   )
 }
