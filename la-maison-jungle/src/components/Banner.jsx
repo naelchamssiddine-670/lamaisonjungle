@@ -10,7 +10,7 @@ import logo from '../assets/nico-ruge.jpg'
 
 
 
-const Banner = () => {
+const Banner = ({children}) => {
     // Je cree une variable qui contient le texte du titre de ma banniere.
     const title = "Bienvenue à la maison"
 
@@ -20,12 +20,7 @@ const Banner = () => {
     return (
         // Cette div est le bloc principal de la banniere.
         <div className= {styles.banner}>
-            {/* Cette balise img affiche l'image du logo importee plus haut. */}
-            <img src={logo} alt="Logo de la maison"
-            className={styles.logo}/>
-
-            {/* Cette balise h1 affiche le titre contenu dans la variable title. */}
-            <h1 className={styles.title}>{title}</h1>
+            {children}
 
         </div>
     )

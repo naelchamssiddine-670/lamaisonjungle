@@ -1,19 +1,54 @@
-.Impgplantlist{
+/* Style de la liste qui contient toutes les plantes. */
+.lmpgPlantlist{
+    /* Enlève les puces par défaut de la liste <ul>. */
     list-style-type :none;
+    /* Ajoute de l'espace à l'intérieur de la liste. */
     padding: 32px;
+    /* Place les éléments de la liste les uns à côté des autres. */
     display: flex;
+    /* Limite la largeur maximale de la liste. */
     max-width: 800px;
+    /* Change la couleur de fond de la liste. */
+    background-color: rgb(41, 43, 38);
 }
 
-.Imgplantitems{
+/* Style de chaque plante affichée dans la liste. */
+.lmgPlantitems{
+    /* Ajoute une bordure rouge autour de chaque élément. */
     border: solid 2px rgb(229, 14, 14);
+    /* Arrondit les angles de la bordure. */
     border-radius: 10px;
+    /* Donne une taille fixe à chaque élément. */
     height: 150px;
     width: 200px;
+    /* Ajoute un petit espace autour de chaque élément. */
     margin: 5px;
+    /* Active Flexbox pour organiser le contenu à l'intérieur. */
     display: flex;
+    /* Centre le contenu horizontalement. */
     align-items: center;
+    /* Centre le contenu verticalement. */
     justify-content: center;
+    /* Place les éléments internes les uns en dessous des autres. */
     flex-direction: column;
+    /* Permet de positionner un élément enfant en absolute à l'intérieur. */
     position: relative;
+}
+
+/* Style du badge qui indique une vente ou une mise en avant. */
+.lmjSales{
+    /* Positionne le badge par rapport à son parent en position relative. */
+    position: absolute;
+    /* Colle le badge à droite de son parent. */
+    right: 0;
+    /* Place le badge à 10px du haut. */
+    top: 10px;
+    /* Rend le texte un peu plus épais. */
+    font-weight: 500;
+    /* Met le texte en blanc. */
+    color: white;
+    /* Ajoute de l'espace autour du texte du badge. */
+    padding: 5px 10px;
+    /* Donne une couleur de fond jaune au badge. */
+    background-color: #e7c00e;
 }

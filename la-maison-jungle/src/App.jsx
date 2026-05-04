@@ -12,6 +12,10 @@ import Cart from './components/Cart'
 
 import ShoppingList from './components/ShoppingList'
 
+import logo from './assets/nico-ruge.jpg'
+
+import styles from './styles/Banner.module.css'
+
 // Je déclaration le composant principal de l'application
 function App() {
 
@@ -19,7 +23,9 @@ function App() {
   return (
     <>
        {/* Affichage du composant Banner */}
-      <Banner />
+      <Banner>
+        <img src={logo} alt="Logo de la maison" className={styles.logo}/>
+      </Banner>
 
       {/* Affichage du composant Cart */}
       <Cart />
