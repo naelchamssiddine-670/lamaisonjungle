@@ -1,0 +1,45 @@
+.questionForm {
+    width: min(500px, calc(100% - 32px));
+    margin: 32px auto;
+    padding: 20px;
+    border: 1px solid #cfe3d4;
+    border-radius: 8px;
+    background-color: #f4fbf5;
+    display: flex;
+    gap: 12px;
+    box-sizing: border-box;
+}
+
+.questionForm input {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #a8c8b2;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.questionForm input:focus {
+    border-color: #31b572;
+    outline: 2px solid rgba(49, 181, 114, 0.25);
+}
+
+.questionForm button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #31b572;
+    color: white;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.questionForm button:hover {
+    background-color: #258f5a;
+}
+
+@media (max-width: 600px) {
+    .questionForm {
+        flex-direction: column;
+    }
+}

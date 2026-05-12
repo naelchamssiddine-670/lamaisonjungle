@@ -1,0 +1,42 @@
+:global(.lmj-footer) {
+    margin-top: 32px;
+    padding: 24px;
+    border-top: 2px solid #cfe3d4;
+    background-color: #f4fbf5;
+    color: #1f3d2b;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+}
+
+:global(.lmj-footer-elem) {
+    font-weight: 600;
+}
+
+:global(.lmj-footer input) {
+    width: min(360px, 100%);
+    padding: 10px 12px;
+    border: 1px solid #a8c8b2;
+    border-radius: 6px;
+    background-color: white;
+    color: #243528;
+    font: inherit;
+    box-sizing: border-box;
+}
+
+:global(.lmj-footer input:focus) {
+    border-color: #31b572;
+    outline: 3px solid rgba(49, 181, 114, 0.2);
+}
+
+:global(.lmj-footer input::placeholder) {
+    color: #7d8c82;
+}
+
+@media (max-width: 600px) {
+    :global(.lmj-footer) {
+        padding: 20px 16px;
+    }
+}

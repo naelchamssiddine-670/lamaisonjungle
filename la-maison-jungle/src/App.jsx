@@ -8,9 +8,13 @@ import Cart from './components/Cart'
 
 import ShoppingList from './components/ShoppingList'
 
+import QuestionForm from './components/QuestionForm'
+
 import logo from './assets/nico-ruge.jpg'
 
 import styles from './styles/Banner.module.css'
+
+import Footer from './components/Footer'
 
 // Je déclaration le composant principal de l'application
 function App() {
@@ -28,6 +32,11 @@ function App() {
 
       {/* Affichage du composant ShoppingList */}
       <ShoppingList />
+
+      {/* Affichage du formulaire */}
+      <QuestionForm />
+      {/* Affichage du composant Footer */}
+      <Footer />
     </>
   )
 }
